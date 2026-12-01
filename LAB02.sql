@@ -23,7 +23,7 @@ Dept(
 )
 
 INSERT INTO Student Values('683380101-9','สุธีมา ภาษา','Sutheema Phasa','วิทยาการคอมพิวเตอร์','F01','D01');
-INSERT INTO Student Values('683380662-9','ปิยเชษฏ์ แสนชาติ','Piyachet Saenchat','วิทยาการคอมพิวเตอร์','F02',D02');
+INSERT INTO Student Values('683380662-9','ปิยเชษฐ์ แสนชาติ','Piyachet Saenchat','วิทยาการคอมพิวเตอร์','F02',D02');
 INSERT INTO Student Values('683380102-7','สุริยะ นาคเสน','Suriya Naksen','วิทยาการคอมพิวเตอร์','F03','D03');
 INSERT INTO Student Values('683380092-4','ภูมิพัฒน์ เหม','Phumiphat Hem','วิทยาการคอมพิวเตอร์','F04','D04');
 INSERT INTO Student Values('683380074-6','ณัฐฏากร ศรีชน','Nadtakron Srichon','วิทยาการคอมพิวเตอร์','F05','D05');
