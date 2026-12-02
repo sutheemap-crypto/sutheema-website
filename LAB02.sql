@@ -22,11 +22,10 @@ Dept(
 	DName_Eng	VARCHAR2(80)
 )
 
-INSERT INTO Student Values('683380101-9','สุธีมา ภาษา','Sutheema Phasa','วิทยาการคอมพิวเตอร์','F01','D01');
-INSERT INTO Student Values('683380662-9','ปิยเชษฐ์ แสนชาติ','Piyachet Saenchat','วิทยาการคอมพิวเตอร์','F02',D02');
-INSERT INTO Student Values('683380102-7','สุริยะ นาคเสน','Suriya Naksen','วิทยาการคอมพิวเตอร์','F03','D03');
-INSERT INTO Student Values('683380092-4','ภูมิพัฒน์ เหม','Phumiphat Hem','วิทยาการคอมพิวเตอร์','F04','D04');
-INSERT INTO Student Values('683380074-6','ณัฐฏากร ศรีชน','Nadtakron Srichon','วิทยาการคอมพิวเตอร์','F05','D05');
+INSERT INTO Student Values('683380101-9','สุธีมา','ภาษา','นครพนม','F01','D03');
+INSERT INTO Student Values('683380662-9','ปิยเชษฐ์','แสนชาติ','อุบลราชธานี','F01','D03');
+INSERT INTO Student Values('683380102-7','สุริยะ','นาคเสน','อุดรธานี','F02','D01');
+INSERT INTO Student Values('683380092-4','ภูมิพัฒน์','เหม','นครพนม','F03','D01');
 
 CREATE TABLE Student
 (	StdID		Char(11),
