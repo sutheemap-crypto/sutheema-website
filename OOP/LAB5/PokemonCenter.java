@@ -9,7 +9,7 @@ public class PokemonCenter {
 	        return centerName;
 	    }
 	    
-	    public void healPokemon(Pokemon pokemon) {
+	    public void healPokemon(Pokemon pokemon) { //task 4
 	        if (pokemon != null) {
 	            pokemon.heal(30); // ****
 	            //print (??????)
