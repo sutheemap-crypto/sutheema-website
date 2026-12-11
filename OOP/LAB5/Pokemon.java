@@ -33,10 +33,9 @@ public class Pokemon {
     	if (this.skill == null) {
     		//System.out.print("[ชื่อโปเกม่อน] learned [ชื่อสกิล]!");
     		return 0;
-    	} else {
-    		//System.out.print("[ชื่อโปเกม่อน] uses [ชื่อสกิล]!");
-    		return this.attack_power + this.skill.getSkillPower();
     	}
+    	//System.out.print("[ชื่อโปเกม่อน] uses [ชื่อสกิล]!");
+    	return this.attack_power + this.skill.getSkillPower();
     }
     
     public int attack() {
