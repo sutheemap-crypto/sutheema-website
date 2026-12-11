@@ -35,5 +35,14 @@ public class Trainer {
         }
     }
 
+	public void visitCenter(PokemonCenter center) { //task5
+        //print (????)
+        for (int i = 0; i < team.length; i++) {
+            if (team[i] != null) {
+                center.healPokemon(team[i]);
+            }
+        }
+    }
+
     
 }
